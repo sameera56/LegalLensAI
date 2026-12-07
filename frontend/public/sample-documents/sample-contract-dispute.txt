@@ -1,0 +1,25 @@
+FICTIONAL TEST DOCUMENT
+Not a real judgment. Created only to test document upload and extraction.
+
+BEFORE THE FICTIONAL COMMERCIAL COURT
+
+Northstar Fabrication Ltd. v. Cedar Supply Co.
+Decision date: 6 September 2023
+
+JUDGMENT
+
+1. Northstar Fabrication Ltd. claims that Cedar Supply Co. delivered industrial components thirty days after the agreed delivery date. Northstar says the delay caused production losses.
+
+2. Cedar Supply Co. argues that a flood disrupted its warehouse operations and that Northstar accepted a revised delivery schedule by email.
+
+3. The principal issue is whether the parties agreed to extend the delivery date and whether the contract permits recovery of the claimed production losses.
+
+4. Clause 8 of the fictional Supply Agreement requires written notice of a delay. Clause 14 limits recoverable losses unless the parties expressly agree otherwise.
+
+5. The Court reviews the email exchange, delivery records, and the parties' conduct after the flood. The emails show that Northstar acknowledged a revised date but did not waive its claim for documented costs.
+
+6. The Court finds that the revised date was accepted, but the agreement did not eliminate the notice requirement or expand the damages permitted by Clause 14.
+
+7. Judgment is entered for Northstar for the proven direct costs that fall within Clause 14. The claim for speculative lost profits is dismissed.
+
+END OF FICTIONAL TEST DOCUMENT

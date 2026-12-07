@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.venv*
+node_modules/
+
+# Node
+frontend/dist/
+frontend/.vite/
+/data/*.db
+/backend/data/*.db
+/backend/data/*.sqlite*
+/backend/data/uploads/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Build / logs
+*.log
