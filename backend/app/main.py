@@ -26,7 +26,7 @@ logger = logging.getLogger(__name__)
 
 @asynccontextmanager
 async def lifespan(_: FastAPI) -> AsyncIterator[None]:
-    if settings.app_env.lower() == "development":
+    if settings.app_env.lower() == "development" or settings.auto_create_tables:
         Base.metadata.create_all(bind=engine)
     yield
 

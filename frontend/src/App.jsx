@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 
-const apiBase = '/api';
+const apiBase = import.meta.env.VITE_API_BASE_URL || '/api';
 
 const networkNodes = [
   { name: 'Cases', left: '14%', top: '18%', pageIndex: 2 },

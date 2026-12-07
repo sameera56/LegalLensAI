@@ -56,6 +56,12 @@ npm run dev
 
 Open the local URL printed by Vite (usually `http://localhost:5173`), select **Analyze a Case**, create a demo account, choose `data\sample_documents\demo_case.txt`, and select **Upload and analyze**. The result shows a short summary, cases found for the parties named in the document, and similar cases from the built-in precedent library. Party case counts only cover that library and the current user's uploaded documents; they are not a count of all cases filed in court. SQLite is used by default; Docker, PostgreSQL, and an AI API key are not needed for this sample upload flow. The demo summary uses local text processing.
 
+### Public hosting on Render
+
+The repository includes a Render Blueprint in `render.yaml`. To deploy, sign in to Render, create a new **Blueprint** using this GitHub repository, review the web service, static site, PostgreSQL database, and persistent upload disk, then apply the Blueprint. Render will provide public `onrender.com` URLs and deploy future changes from the connected branch.
+
+The Blueprint uses paid persistent resources so uploaded files and account data survive service restarts. Current base pricing is approximately **$13.25 USD/month** ($7 API service + $6 PostgreSQL + about $0.25 for a 1 GB upload disk), before any additional storage or bandwidth charges. Provider pricing can change; check the Render dashboard before applying the Blueprint. The API service is configured with a generated secret and PostgreSQL. For real or confidential legal documents, complete a security and privacy review before inviting users to upload them.
+
 ### More demo cases
 
 Full-text judgment copies are bundled as `.txt` files in `data\sample_documents\`. Select any of these from **Analyze a Case → Choose document**:
