@@ -455,7 +455,9 @@ function App() {
       });
       const data = await response.json();
       if (!response.ok) {
-        throw new Error(getApiErrorMessage(data.detail, `Upload failed (HTTP ${response.status}).`));
+        const error = new Error(getApiErrorMessage(data.detail, `Upload failed (HTTP ${response.status}).`));
+        error.status = response.status;
+        throw error;
       }
       setDocumentAnalysis(data.analysis ? {
         fileName: selectedFile.name,
@@ -474,7 +476,17 @@ function App() {
         ? documents
         : [{ id: data.document_id, file_name: selectedFile.name, status: data.status }, ...documents]);
     } catch (error) {
-      setUploadError(error.message || 'Unable to upload this document.');
+      if (error.status === 401 || error.message === 'Could not validate credentials') {
+        sessionStorage.removeItem('legallens_access_token');
+        setAccessToken('');
+        setAuthMode('login');
+        setAuthError('');
+        setAuthMessage('Your session expired. Sign in again to continue; your selected document is still ready.');
+        setReturnToUpload(true);
+        setActiveModal('auth');
+      } else {
+        setUploadError(error.message || 'Unable to upload this document.');
+      }
     } finally {
       setIsUploading(false);
     }
